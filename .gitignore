@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+mlruns/
+mlartifacts/
+mlflow/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.venv/
+.ipynb_checkpoints/
+.env
+.env.*

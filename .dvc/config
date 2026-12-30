@@ -1,0 +1,6 @@
+[core]
+    remote = storage
+[cache]
+    dir = /content/drive/MyDrive/TicketRouter-Faculty-Lab/dvc-cache
+['remote "storage"']
+    url = /content/drive/MyDrive/TicketRouter-Faculty-Lab/dvc-storage

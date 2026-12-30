@@ -1,0 +1,5 @@
+Path                          accuracy    f1_weighted    macro_f1    precision_weighted    recall_weighted
+metrics/faculty_metrics.json  1.0         1.0            1.0         1.0                   1.0
+
+
+Exit code: 0

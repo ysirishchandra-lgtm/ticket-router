@@ -1,0 +1,6 @@
+?? app/
+?? deploy/
+?? monitoring/
+
+
+Exit code: 0
